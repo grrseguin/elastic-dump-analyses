@@ -1,5 +1,0 @@
-fastapi==0.115.0
-uvicorn==0.30.6
-python-multipart==0.0.9
-jsonpath-ng==1.6.1
-requests==2.31.0

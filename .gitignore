@@ -1,44 +1,12 @@
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
-frontend/node_modules/
-frontend/package-lock.json
-
-### Python
-.venv/
-backend/__pycache__/
-
-
 ### IntelliJ IDEA ###
 .idea/*
 *.iws
 *.iml
 *.ipr
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
-.vscode/
-
 ### Mac OS ###
 .DS_Store
 
-data/*
+yanport-study-evolution_availability/data/*
+yanport-study-evolution_availability/data/!.gitkeep
+yanport-study-evolution_availability/output
