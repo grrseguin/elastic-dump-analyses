@@ -10,3 +10,6 @@
 yanport-study-evolution_availability/data/*
 yanport-study-evolution_availability/data/!.gitkeep
 yanport-study-evolution_availability/output
+yanport-study-is-forecasting-exist/data/*
+yanport-study-is-forecasting-exist/data/!.gitkeep
+yanport-study-is-forecasting-exist/output
